@@ -1,0 +1,14 @@
+claim:
+  # The default limit applies unless a player has chunkclaim.limit.unlimited.
+  max-claims-per-player: 10
+  cost:
+    diamonds: 10
+    # When true, the whole price must be in the player's main hand.
+    require-in-hand: true
+  flags:
+    allow-build: false
+    allow-interact: false
+    allow-containers: false
+    allow-doors: false
+    allow-pvp: false
+    allow-explosions: false
